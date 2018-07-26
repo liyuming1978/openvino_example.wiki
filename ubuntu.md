@@ -1,0 +1,6 @@
+这里是一个6路检测的demo, 在Ubuntu16.04上编译通过
+这个demo最大化使用了gpu,所以可以用来做优化. 
+里面的detector.cpp写的检测api也比较好用. 
+
+目前视频解码是用ffmpeg软解的, 之前用clcaffe的时候发现使用mediasdk硬解码会导致一定的性能下降
+有关mediasdk+openvino的性能优化有空还得研究一下
